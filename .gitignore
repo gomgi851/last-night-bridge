@@ -1,0 +1,6 @@
+.godot/
+*.blend
+*.blend1
+godot_path.txt
+fonts/
+__pycache__/
